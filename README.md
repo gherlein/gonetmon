@@ -156,3 +156,11 @@ You can build your own queries based on your own naming convention.
 # Gonetmon License
 
 This project is released under the [MIT License](https://gherlein.mit-license.org).
+
+## Write-ups
+
+I wrote about this on my blog:
+
+- [Local Data Collection and Command Distribution](https://blog.herlein.com/post/local-data-collection/)
+- [Power Costs](https://blog.herlein.com/post/power/)
+- [Raspberry Pi Zero W Fun](https://blog.herlein.com/post/rpi-zero-w/)
